@@ -1,0 +1,14 @@
+interface:
+  display_name: AI Slop Poster
+  short_description: Handwritten posters with pastel panels and doodles
+  default_prompt: Use $ai-slop-poster to turn my notes into a playful illustrated
+    explainer poster.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
